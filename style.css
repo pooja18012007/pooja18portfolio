@@ -1,0 +1,139 @@
+/* Reset some defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #d8c3fc; /* Light purple */
+    color: #333;
+    padding: 20px;
+    font-style: italic;
+}
+
+header {
+    background-color: #7a64ff; /* Darker purple */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-style: italic;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1em;
+    font-style: italic;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.section {
+    background: white;
+    padding: 20px 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    font-style: italic;
+}
+
+h2 {
+    color: #7a64ff;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+ul.asterisk-bullets {
+    list-style: none;
+    padding-left: 20px;
+}
+
+ul.asterisk-bullets li {
+    position: relative;
+    margin-bottom: 8px;
+    padding-left: 15px;
+}
+
+ul.asterisk-bullets li::before {
+    content: "*";
+    position: absolute;
+    left: 0;
+    color: #7a64ff;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.skills-list {
+    display: flex;
+    gap: 20px;
+}
+
+.skills-list li {
+    background-color: #e3dfff; /* lighter purple */
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-style: italic;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    font-style: italic;
+}
+
+label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-style: italic;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-style: italic;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #7a64ff;
+    border: none;
+    color: white;
+    font-weight: 700;
+    border-radius: 5px;
+    cursor: pointer;
+    font-style: italic;
+}
+
+button:hover {
+    background-color: #5b48cc;
+}
+
+#formMessage {
+    margin-top: 15px;
+    font-weight: 600;
+    font-style: italic;
+}
